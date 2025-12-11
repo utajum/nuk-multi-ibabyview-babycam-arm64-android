@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:id="@id/checkBox1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dip30" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TableLayout android:id="@id/tb" android:paddingLeft="@dimen/dip30" android:paddingTop="@dimen/dip5" android:paddingBottom="@dimen/dip5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/checkBox1" android:layout_alignParentLeft="true">
+        <TableRow android:id="@id/tableRow1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@drawable/black" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/schedule_time" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@drawable/black" android:id="@id/textView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/schedule_time" />
+        </TableRow>
+        <TableRow android:id="@id/tableRow2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/Gray" android:id="@id/textView3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/schedule_repeat" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/Gray" android:id="@id/textView4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/schedule_repeat" />
+        </TableRow>
+        <TableRow android:id="@id/tableRow3" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@drawable/red" android:id="@id/textView5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/schedule_record" />
+        </TableRow>
+    </TableLayout>
+</RelativeLayout>

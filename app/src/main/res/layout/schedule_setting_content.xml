@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TableRow android:id="@id/tableRow1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dip5">
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@drawable/black" android:gravity="center" android:layout_gravity="center" android:id="@id/textView3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/schedule_repeat" android:layout_weight="1.0" />
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@drawable/black" android:gravity="center" android:layout_gravity="center" android:id="@id/textView4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/schedule_repeat" android:layout_weight="1.0" />
+            </TableRow>
+            <TableRow android:id="@id/tableRow2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dip5">
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@drawable/black" android:gravity="center" android:layout_gravity="center" android:id="@id/textView1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/schedule_state" android:layout_weight="1.0" />
+                <ToggleButton android:layout_gravity="center" android:id="@id/toggleButton1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:textOn="@string/schedule_start" android:textOff="@string/schedule_stop" android:layout_weight="1.0" />
+            </TableRow>
+        </TableLayout>
+        <TimePicker android:layout_gravity="center" android:id="@id/timePicker1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dip5" />
+    </LinearLayout>
+</ScrollView>

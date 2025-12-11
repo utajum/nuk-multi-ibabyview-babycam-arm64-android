@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_root" android:padding="10.0dip" android:layout_width="350.0sp" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/scrollView1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <Button android:id="@id/btn_MotionDetection" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/motion_detection" />
+            <Button android:id="@id/btn_TemperatureDetection" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/temperature_detection" />
+            <Button android:id="@id/btn_VolumDetection" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/volume_detection" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

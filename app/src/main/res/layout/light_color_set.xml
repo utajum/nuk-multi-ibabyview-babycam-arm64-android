@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/flNightLightColor" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightBackGround" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/night_light_back_ground" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightBlue" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/blue_only" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightYellow" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/yellow_only" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightPurple" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/purple_only" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightGreen" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/green_only" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightRed" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/red_only" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivNightLightFocus" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/blue_focus" />
+    </FrameLayout>
+</LinearLayout>

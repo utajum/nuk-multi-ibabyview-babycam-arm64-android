@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- GCM C2D_MESSAGE permission -->
+    <permission
+        android:name="com.es.nuk.ibabyview.permission.C2D_MESSAGE"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.es.nuk.ibabyview.permission.C2D_MESSAGE"/>
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29"/>
+
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+
+    <application
+        android:name="com.es.nuk.ibabyview.GlobalApplication"
+        android:allowBackup="true"
+        android:extractNativeLibs="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.NoTitleBar"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34">
+
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false"/>
+
+        <activity
+            android:name="com.es.nuk.ibabyview.ELPortalActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.es.nuk.ibabyview.ELCamActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:theme="@android:style/Theme.NoTitleBar"/>
+
+        <activity
+            android:name="com.es.nuk.ibabyview.CameraListActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.es.nuk.ibabyview.CameraSettingActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.zxing.client.android.CaptureActivity"
+            android:label="QRCode Scanner"
+            android:exported="false"
+            android:screenOrientation="landscape"/>
+
+        <activity
+            android:name="com.google.zxing.client.android.HelpActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.es.nuk.ibabyview.VideoActivity"
+            android:configChanges="orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="landscape"/>
+
+        <activity
+            android:name="com.google.zxing.client.android.share.ShareActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.zxing.client.android.PreferencesActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.zxing.client.android.share.AppPickerActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.google.zxing.client.android.share.BookmarkPickerActivity"
+            android:exported="false"/>
+
+        <service
+            android:name="com.es.nuk.ibabyview.GCMIntentService"
+            android:exported="false"/>
+
+    </application>
+</manifest>

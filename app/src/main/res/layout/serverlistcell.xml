@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/linearLayout1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/containBGLayout" android:layout_width="fill_parent" android:layout_height="80.0sp">
+            <ImageView android:id="@id/statesImage" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_marginLeft="10.0sp" android:src="@drawable/ic_launcher" android:layout_centerVertical="true" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@drawable/white" android:ellipsize="end" android:linksClickable="true" android:id="@id/textViewDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0sp" android:text="Large Text" android:maxLines="1" android:lines="1" android:layout_toLeftOf="@id/imageView2" android:layout_toRightOf="@id/statesImage" android:layout_alignTop="@id/statesImage" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@drawable/white" android:ellipsize="end" android:linksClickable="true" android:id="@id/textViewStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Large Text" android:maxLines="1" android:lines="1" android:layout_alignLeft="@id/textViewDescription" android:layout_alignRight="@id/textViewUID" android:layout_alignParentBottom="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@drawable/white" android:ellipsize="end" android:linksClickable="true" android:id="@id/textViewUID" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Large Text" android:maxLines="1" android:lines="1" android:layout_below="@id/textViewDescription" android:layout_alignLeft="@id/textViewDescription" android:layout_alignRight="@id/textViewDescription" />
+            <ImageView android:id="@id/imageView2" android:layout_width="50.0sp" android:layout_height="50.0sp" android:src="@drawable/arrow2" android:layout_alignTop="@id/textViewDescription" android:layout_alignParentRight="true" />
+            <ImageView android:id="@id/imageView1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/off" android:layout_toLeftOf="@id/imageView2" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

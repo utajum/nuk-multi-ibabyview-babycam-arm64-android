@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/RelativeLayout_nightlight" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/tvNightLight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dip10" android:text="@string/night_light" />
+    <View android:id="@id/whiteView" android:background="@drawable/white" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/tvNightLight" />
+    <ScrollView android:id="@id/scrollViewNightLight" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/whiteView">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/LinearLayoutNightLight" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/LinearLayoutNightLightColorSet" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <include layout="@layout/light_color_set" />
+                    </LinearLayout>
+                    <View android:background="@drawable/red" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/LinearLayoutNightLightSet" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <include layout="@layout/light_set" />
+                    </LinearLayout>
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

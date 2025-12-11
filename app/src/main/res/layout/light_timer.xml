@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/lightTimerLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/tvLightTimer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dip5" android:layout_marginRight="@dimen/dip5" android:text="@string/timer_set" />
+    <View android:id="@id/whiteView" android:background="@drawable/white" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/tvLightTimer" />
+    <ScrollView android:id="@id/scrollViewNightLight" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/whiteView">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RadioGroup android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/rgLightTimer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ten" android:layout_marginBottom="@dimen/ten">
+                <RadioButton android:id="@id/rb5min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="5min" />
+                <RadioButton android:id="@id/rb10min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10min" />
+                <RadioButton android:id="@id/rb15min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="15min" />
+                <RadioButton android:id="@id/rb20min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20min" />
+                <RadioButton android:id="@id/rb25min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="25min" />
+                <RadioButton android:id="@id/rb30min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30min" />
+            </RadioGroup>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

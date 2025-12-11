@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/LinearLayout2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="60.0sp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center" android:layout_gravity="center" android:id="@id/daysText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="工作日" android:layout_weight="1.0" />
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center" android:layout_gravity="center" android:id="@id/timeText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="時間" android:layout_weight="1.0" />
+    <ToggleButton android:layout_gravity="center" android:id="@id/toggleButton2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textOn="@string/start" android:textOff="@string/Stop" android:text="ToggleButton" android:layout_weight="1.0" />
+    <ToggleButton android:layout_gravity="center" android:id="@id/toggleButton1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textOn="@string/on" android:textOff="@string/off" android:text="ToggleButton" android:layout_weight="1.0" />
+</LinearLayout>

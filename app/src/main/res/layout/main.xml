@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/viewObj" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewFlipper android:id="@id/viewFlipperMain" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/FrameLayoutCamera_3" android:background="@drawable/black" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/LinearLayoutBottomControls" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:layout_gravity="center_vertical" android:id="@id/textViewCameraName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Camera_Name" android:layout_weight="1.0" />
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:layout_gravity="center_vertical" android:id="@id/tempetureText" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="25C" android:layout_weight="0.5" />
+                <ImageView android:id="@id/imageView1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0sp" android:src="@drawable/mix_volume" />
+                <ImageView android:id="@id/irBtn" android:visibility="invisible" android:layout_width="40.0sp" android:layout_height="40.0sp" android:layout_margin="5.0sp" android:src="@drawable/ir_off" android:layout_weight="1.0" android:onClick="@string/irBtnOnClick" />
+                <ImageButton android:id="@id/ImageButton01" android:background="@drawable/clear" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0sp" android:src="@drawable/setting" />
+            </LinearLayout>
+            <FrameLayout android:id="@id/frameLayoutDisplayArea" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:layout_gravity="center|top" android:id="@id/m_layout" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                    <Button android:id="@id/button3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Set Record" />
+                    <Button android:id="@id/button4" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="getRecord" />
+                </LinearLayout>
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:layout_gravity="bottom|center|right" android:id="@id/textViewRecordVideoFileName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginBottom="10.0sp" android:text="Large Text" android:shadowColor="#ff000000" android:shadowDx="2.0" android:shadowDy="2.0" android:shadowRadius="1.0" />
+                <ImageView android:layout_gravity="bottom|center|left" android:id="@id/imageViewRecording" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0sp" android:layout_marginBottom="10.0sp" android:src="@drawable/recording" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/LinearLayoutSideControls" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                <include layout="@layout/live_imbnt" />
+            </LinearLayout>
+            <FrameLayout android:id="@id/cameraFrameLayout" android:layout_width="20.0sp" android:layout_height="fill_parent" android:layout_toLeftOf="@id/LinearLayoutSideControls" android:layout_alignParentLeft="@bool/True">
+                <FrameLayout android:layout_gravity="right" android:id="@id/seekBarFrameLayout" android:layout_width="20.0sp" android:layout_height="fill_parent">
+                    <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/volumeProgress" android:layout_width="15.0sp" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/thirty" android:progress="0" android:indeterminate="false" android:indeterminateOnly="false" android:progressDrawable="@drawable/progress_horizontal1" />
+                    <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="@dimen/ten" android:layout_gravity="bottom|center" android:id="@id/textView6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ten" android:text="Vol" />
+                    <com.es.nuk.ibabyview.VerticalSeekBar android:layout_gravity="center_horizontal" android:id="@id/MseekBarVDT" android:layout_width="40.0sp" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/thirty" android:max="@integer/nineOne" android:progressDrawable="@drawable/seekbar_style" android:thumb="@drawable/thumb" />
+                </FrameLayout>
+                <ImageButton android:layout_gravity="left" android:id="@id/btn_clock" android:background="@drawable/clock" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="10.0sp" android:src="@drawable/clock" android:scaleType="fitCenter" android:onClick="BtnRelayTimeClick" />
+                <ImageButton android:layout_gravity="right" android:id="@id/btn_info" android:background="@drawable/info_icon" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginRight="40.0sp" android:src="@drawable/info_icon" android:scaleType="fitCenter" android:onClick="BtnInfoClick" />
+                <LinearLayout android:layout_gravity="bottom|center|right" android:id="@id/sideButtonsLayout1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="35.0sp">
+                    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/tempIcon" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginBottom="15.0sp" android:src="@drawable/thermometer" />
+                    <TextView android:textAppearance="?android:textAppearanceLarge" android:textColor="#ffff6600" android:layout_gravity="bottom|center|right" android:id="@id/textViewVideoFPS" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/PTZ_Layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <include layout="@layout/live_ptz" />
+                </LinearLayout>
+            </FrameLayout>
+        </RelativeLayout>
+    </ViewFlipper>
+</RelativeLayout>

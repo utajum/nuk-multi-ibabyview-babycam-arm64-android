@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/toggleButtonSavePassword" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:scrollbarStyle="insideOverlay" android:id="@id/scrollView1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/textView1" android:layout_width="150.0sp" android:layout_height="wrap_content" android:text="UID" android:layout_weight="1.0" />
+                <EditText android:id="@id/editTextUID" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:ems="10" android:singleLine="true" android:layout_weight="1.0" android:imeOptions="actionDone" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/textView2" android:layout_width="150.0sp" android:layout_height="wrap_content" android:text="@string/password" android:layout_weight="1.0" />
+                <EditText android:id="@id/editTextPassword" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:ems="10" android:singleLine="true" android:layout_weight="1.0" android:inputType="textPassword" android:imeOptions="actionDone" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/TextView01" android:layout_width="150.0sp" android:layout_height="wrap_content" android:text="@string/description" android:layout_weight="1.0" />
+                <EditText android:id="@id/editTextDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:ems="10" android:singleLine="true" android:layout_weight="1.0" android:imeOptions="actionDone" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/TextView02" android:layout_width="150.0sp" android:layout_height="wrap_content" android:text="@string/notification" android:layout_weight="1.0" />
+                <CheckBox android:id="@id/cb_noti" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:textColor="@drawable/white" android:id="@id/Button01" android:background="@drawable/blue" android:layout_width="wrap_content" android:layout_height="35.0sp" android:layout_marginLeft="5.0sp" android:layout_marginRight="5.0sp" android:text="@string/button_ok" android:layout_weight="0.5" android:onClick="onOKButtonClick" />
+                <Button android:textColor="@drawable/white" android:id="@id/button2" android:background="@drawable/blue" android:layout_width="wrap_content" android:layout_height="35.0sp" android:layout_marginLeft="5.0sp" android:layout_marginRight="5.0sp" android:text="@string/cancel" android:layout_weight="0.5" android:onClick="onCancelButtonClick" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0sp">
+                <Button android:textColor="@drawable/white" android:id="@id/Button03" android:background="@drawable/blue" android:layout_width="fill_parent" android:layout_height="35.0sp" android:layout_marginLeft="5.0sp" android:layout_marginRight="5.0sp" android:text="@string/delete_camera" android:layout_weight="0.5" android:onClick="deleteButtonOnClick" />
+            </LinearLayout>
+            <Button android:textColor="@drawable/white" android:id="@id/button1" android:background="@drawable/blue" android:layout_width="fill_parent" android:layout_height="35.0sp" android:layout_marginLeft="@dimen/five" android:layout_marginTop="10.0sp" android:layout_marginRight="@dimen/five" android:text="@string/qrcode_scan" android:onClick="@string/scanQRCode" />
+            <Button android:textColor="@drawable/white" android:id="@id/button3" android:background="@drawable/blue" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="35.0sp" android:layout_marginLeft="@dimen/five" android:layout_marginTop="@dimen/ten" android:layout_marginRight="@dimen/five" android:text="@string/generate_qrcode" android:onClick="@string/generateQRCode" />
+            <ImageView android:layout_gravity="center" android:id="@id/imageView1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0sp" android:src="@drawable/addp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

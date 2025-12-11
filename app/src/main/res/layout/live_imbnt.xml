@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <LinearLayout android:id="@id/sideButtonsLayout1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/talkButton" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/talk_on" android:scaleType="centerCrop" android:onClick="talkButtonOnClick" />
+                <ImageButton android:id="@id/ImageButtonSnapshot" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/snapshot" android:scaleType="centerCrop" android:onClick="snapshotButtonOnClick" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/sideButtonsLayout2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/recordButton" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/record_2" android:scaleType="centerCrop" android:onClick="recordButtonOnClick" />
+                <ImageButton android:id="@id/playRecordButton" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/playback_2" android:scaleType="centerCrop" android:onClick="playRecordedButtonOnClick" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/sideButtonsLayout3" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/videoButton" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/video_off" android:scaleType="centerCrop" android:onClick="videoButtonOnClick" />
+                <ImageButton android:id="@id/audioButton" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/audio_zz" android:scaleType="centerCrop" android:onClick="audioButtonOnClick" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/sideButtonsLayout4" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/imageButton6" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/microphone" android:scaleType="centerCrop" android:onClick="@string/onMicrophoneClick" />
+                <ImageView android:id="@id/volumBtn" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/volumbtn" android:scaleType="centerCrop" android:onClick="@string/volumBtnOnClick" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/sideButtonsLayout5" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/uploadMP3Button" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/sendmusic" android:scaleType="centerCrop" android:onClick="uploadMP3ButtonOnClick" />
+                <ImageButton android:id="@id/imageButton11" android:background="#ff000000" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/setting" android:scaleType="centerCrop" android:onClick="settingButtonOnClick" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/sideButtonsLayout6" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/lightButton" android:background="#ff000000" android:visibility="gone" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/ir_off" android:scaleType="centerCrop" android:onClick="lightButtonOnClick" />
+                <ImageButton android:id="@id/browsePhotoButton" android:background="#ff000000" android:visibility="gone" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/browser_2" android:scaleType="centerCrop" android:onClick="launchTimeIntervalDialog" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/sideButtonsLayout7" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/nullButton" android:background="#ff000000" android:visibility="invisible" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/ir_off" android:scaleType="centerCrop" />
+                <ImageButton android:id="@id/PtzButton" android:background="#ff000000" android:visibility="visible" android:layout_width="50.0sp" android:layout_height="50.0sp" android:layout_margin="5.0sp" android:src="@drawable/ptz_off" android:scaleType="centerCrop" android:onClick="ptzButtonOnClick" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

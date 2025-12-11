@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/RelativeLayout1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/textView9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dip10" android:text="Motion Detection" />
+    <View android:id="@id/whiteView" android:background="@drawable/white" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/textView9" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dip10" android:layout_below="@id/textView9">
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dip10" android:text="@string/threesec" android:layout_below="@id/textView3" android:layout_alignParentLeft="true" />
+                <TextView android:id="@id/textView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dip10" android:text="@string/sixtysec" android:layout_below="@id/textView4" android:layout_alignParentRight="true" />
+                <SeekBar android:id="@id/seekBar_motion" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dip10" android:layout_marginRight="@dimen/dip10" android:max="57" android:layout_below="@id/textView1" />
+                <TextView android:id="@id/textView3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="@dimen/dip30" android:text="Trigger Duration:" android:layout_below="@id/linearLayouttop" android:layout_centerHorizontal="true" />
+                <TextView android:id="@id/textView4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="@dimen/dip10" android:text="Sec." android:layout_toRightOf="@id/tv_motionDuration" android:layout_below="@id/linearLayouttop" />
+                <TextView android:id="@id/tv_motionDuration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="@dimen/dip10" android:text="3" android:layout_toRightOf="@id/textView3" android:layout_below="@id/linearLayouttop" />
+                <LinearLayout android:id="@id/pir_format" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_below="@id/seekBar_motion">
+                    <TextView android:textSize="20.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="Sensitivity : " android:layout_below="@id/seekBar_motion" android:layout_alignParentLeft="true" />
+                    <RadioGroup android:orientation="horizontal" android:id="@id/rb_motion_sensitive_group" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <RadioButton android:id="@id/rb_motion_sen_low" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0sp" android:checked="true" android:text="LOW" />
+                        <RadioButton android:id="@id/rb_motion_sen_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0sp" android:text="MEDIUM" />
+                        <RadioButton android:id="@id/rb_motion_sen_high" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HIGH" />
+                    </RadioGroup>
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

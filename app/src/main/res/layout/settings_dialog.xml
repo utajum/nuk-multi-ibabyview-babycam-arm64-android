@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_root" android:padding="10.0dip" android:layout_width="350.0sp" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/scrollView1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <Button android:id="@id/buttonWifiSetting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/wifi_setting" />
+            <Button android:id="@id/buttonJoinHomeAP" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/join_home_ap" />
+            <Button android:id="@id/buttonCameraSetting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/camera_setting" />
+            <Button android:id="@id/buttonMotionDetection" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/motion_detection" />
+            <Button android:id="@id/buttonNotification" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/notification_setting" />
+            <Button android:id="@id/buttonNightLight" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/night_light" />
+            <Button android:id="@id/buttonUploadMp3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/upload_mp3" />
+            <Button android:id="@id/buttonReset" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/reset_to_default" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

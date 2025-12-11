@@ -1,0 +1,66 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.es.nuk.ibabyview'
+    compileSdk 33
+
+    useLibrary 'org.apache.http.legacy'
+
+    defaultConfig {
+        applicationId "com.es.nuk.ibabyview"
+        minSdk 21
+        targetSdk 33
+        versionCode 4
+        versionName "1.7-utajum"
+
+        // Support both 32-bit and 64-bit ARM architectures
+        ndk {
+            abiFilters "armeabi-v7a", "arm64-v8a"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            debuggable true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.compilerArgs << "-Xlint:-unchecked" << "-Xlint:-deprecation"
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    packagingOptions {
+        pickFirst 'lib/armeabi-v7a/libIOTCAPIs.so'
+        pickFirst 'lib/armeabi-v7a/libAVAPIs.so'
+        pickFirst 'lib/armeabi/libIOTCAPIs.so'
+        pickFirst 'lib/armeabi/libAVAPIs.so'
+        // Extract native libs to allow 32-bit libs on 64-bit devices
+        jniLibs {
+            useLegacyPackaging = true
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'com.google.zxing:core:3.5.2'
+    // Apache HTTP legacy for newer Android versions
+    implementation 'org.apache.httpcomponents:httpclient-android:4.3.5.1'
+}

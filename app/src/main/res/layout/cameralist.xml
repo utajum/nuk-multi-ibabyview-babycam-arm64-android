@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/relativeLayout3" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/relativeLayout2" android:background="@drawable/lightblue" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/imageButton1" android:background="@drawable/addp" android:layout_width="50.0sp" android:layout_height="50.0sp" android:scaleType="fitCenter" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:onClick="addCameraButtonObClick" />
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:textColor="@drawable/white" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0sp" android:text="@string/camera_list" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ListView android:id="@id/listView1" android:layout_width="fill_parent" android:layout_height="432.0dip" android:layout_below="@id/relativeLayout2" />
+    </RelativeLayout>
+</LinearLayout>

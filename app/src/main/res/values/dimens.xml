@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fifty">50.0sp</dimen>
+    <dimen name="sixty">60.0sp</dimen>
+    <dimen name="thirty">30.0sp</dimen>
+    <dimen name="five">5.0sp</dimen>
+    <dimen name="ten">10.0sp</dimen>
+    <dimen name="twenty">20.0sp</dimen>
+    <dimen name="dip5">5.0dip</dimen>
+    <dimen name="dip10">10.0dip</dimen>
+    <dimen name="dip30">30.0dip</dimen>
+</resources>

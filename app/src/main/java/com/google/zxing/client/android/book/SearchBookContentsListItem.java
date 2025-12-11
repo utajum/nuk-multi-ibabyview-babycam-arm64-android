@@ -1,0 +1,60 @@
+package com.google.zxing.client.android.book;
+
+import android.content.Context;
+import android.text.Spannable;
+import android.text.SpannableString;
+import android.text.style.StyleSpan;
+import android.util.AttributeSet;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import com.es.nuk.ibabyview.R;
+
+/* loaded from: classes.dex */
+public final class SearchBookContentsListItem extends LinearLayout {
+    private TextView pageNumberView;
+    private TextView snippetView;
+
+    SearchBookContentsListItem(Context context) {
+        super(context);
+    }
+
+    public SearchBookContentsListItem(Context context, AttributeSet attrs) {
+        super(context, attrs);
+    }
+
+    @Override // android.view.View
+    protected void onFinishInflate() {
+        super.onFinishInflate();
+        this.pageNumberView = (TextView) findViewById(R.id.page_number_view);
+        this.snippetView = (TextView) findViewById(R.id.snippet_view);
+    }
+
+    public void set(SearchBookContentsResult result) {
+        this.pageNumberView.setText(result.getPageNumber());
+        String snippet = result.getSnippet();
+        if (snippet.length() > 0) {
+            if (result.getValidSnippet()) {
+                String lowerQuery = SearchBookContentsResult.getQuery().toLowerCase();
+                String lowerSnippet = snippet.toLowerCase();
+                Spannable styledSnippet = new SpannableString(snippet);
+                StyleSpan boldSpan = new StyleSpan(1);
+                int queryLength = lowerQuery.length();
+                int offset = 0;
+                while (true) {
+                    int pos = lowerSnippet.indexOf(lowerQuery, offset);
+                    if (pos >= 0) {
+                        styledSnippet.setSpan(boldSpan, pos, pos + queryLength, 0);
+                        offset = pos + queryLength;
+                    } else {
+                        this.snippetView.setText(styledSnippet);
+                        return;
+                    }
+                }
+            } else {
+                this.snippetView.setText(snippet);
+            }
+        } else {
+            this.snippetView.setText("");
+        }
+    }
+}

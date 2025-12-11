@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/linearLayout1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/imageView1" android:layout_width="0.0dip" android:layout_height="60.0dip" android:layout_marginLeft="@dimen/dip5" android:layout_marginRight="@dimen/dip5" android:src="@drawable/clear" android:layout_weight="1.0" android:contentDescription="@string/image_cell" />
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/textView1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/time" android:layout_weight="9.0" />
+</LinearLayout>

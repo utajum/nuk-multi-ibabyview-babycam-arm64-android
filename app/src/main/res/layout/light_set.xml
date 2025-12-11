@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <TextView android:layout_gravity="center" android:id="@id/tvNightLightSwitch" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/night_light" android:layout_weight="2.0" />
+            <RadioGroup android:orientation="horizontal" android:id="@id/rgNightLightSwitch" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:layout_weight="3.0">
+                <RadioButton android:textSize="14.0dip" android:id="@id/rbNightLightOn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/on" />
+                <RadioButton android:textSize="14.0dip" android:id="@id/rbNightLightOff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/off" />
+            </RadioGroup>
+        </LinearLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <TextView android:layout_gravity="center" android:id="@id/tvBreathingLightSwitch" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/breathing_light" android:layout_weight="2.0" />
+            <RadioGroup android:gravity="left" android:orientation="horizontal" android:id="@id/rgBreathingLightSwitch" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:layout_weight="3.0">
+                <RadioButton android:textSize="14.0dip" android:id="@id/rbBreathingLightOn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/on" />
+                <RadioButton android:textSize="14.0dip" android:id="@id/rbBreathingLightOff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:checked="true" android:text="@string/off" />
+            </RadioGroup>
+        </LinearLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="10.0dip" android:layout_weight="1.0">
+            <LinearLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageButton android:layout_gravity="left" android:id="@id/btn_clock" android:background="@drawable/timer" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginLeft="5.0sp" android:src="@drawable/timer" android:scaleType="fitCenter" />
+            </LinearLayout>
+            <TextView android:layout_gravity="center" android:id="@id/tvBreathingLightTimer" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/timer" android:layout_weight="1.0" />
+            <Button android:id="@id/btTimerSet" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="5min" android:layout_weight="2.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
